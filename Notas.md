@@ -16,3 +16,11 @@
 
 
 <img width="1024" height="1536" alt="diagrama flujo pseudocodigo" src="https://github.com/user-attachments/assets/f1abe57e-3d93-4967-a8a1-df36cdf1c4a3" />
+
+<img width="1024" height="1536" alt="operadores en ansi c" src="https://github.com/user-attachments/assets/8fbf3812-1223-4491-b33c-7e0889db2e68" />
+
+<img width="1024" height="1536" alt="variables y tipos de datos" src="https://github.com/user-attachments/assets/3fbdb733-a69e-411e-9739-0fc2f69a3925" />
+
+Metodología de resolución de problemas
+
+[02_Metodología de resolución de problemas.pdf](https://github.com/user-attachments/files/31739765/02_Metodologia.de.resolucion.de.problemas.pdf)
