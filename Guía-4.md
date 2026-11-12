@@ -5,7 +5,7 @@ Universidad Autónoma de la Ciudad de México.
 
 Los ejercicios de esta guía se encuentran en el siguiente documento PDF.
 
-[ejercicios 4.pdf](https://github.com/user-attachments/files/34720715/ejercicios.4.pdf)
+[ejercicios 4.pdf](https://github.com/user-attachments/files/34720744/ejercicios.4.pdf)
 
 ## Contenido
 
