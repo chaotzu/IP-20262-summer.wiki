@@ -3,7 +3,9 @@
 Guía de estudio del cuarto examen de Introducción a la programación.
 Universidad Autónoma de la Ciudad de México.
 
-Los ejercicios de esta guía se encuentran en un documento PDF aparte.
+Los ejercicios de esta guía se encuentran en el siguiente documento PDF.
+
+[ejercicios 4.pdf](https://github.com/user-attachments/files/34720715/ejercicios.4.pdf)
 
 ## Contenido
 
